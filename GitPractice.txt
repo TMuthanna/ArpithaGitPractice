@@ -1,9 +1,9 @@
 Team Members:
-Arpitha
-Parvathi
-Pranav
-Gowtham
-Anusha
-Swetha
-pooja
-raju
+Arpitha-BE
+Parvathi-BE
+Pranav-BA
+Gowtham-BSC
+Anusha-BCOM
+Swetha-BA
+pooja-BBA
+raju-BCA
