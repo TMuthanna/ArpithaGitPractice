@@ -7,3 +7,5 @@ Anusha-BCOM
 Swetha-BA
 pooja-BBA
 raju-BCA
+swathi-MBA
+Kiran-MCA
